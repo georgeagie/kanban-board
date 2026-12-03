@@ -2,9 +2,11 @@
 
 FastAPI + SQLAlchemy (sqlite3) API for the kanban board.
 
+For the full project, the API routes and the frontend, read the [root README](../README.md).
+
 ## Setup
 
-Dependencies are managed with [uv](https://docs.astral.sh/uv/). Already initialized; to reinstall:
+The backend uses [uv](https://docs.astral.sh/uv/) to manage its dependencies. To install them, run:
 
 ```bash
 cd backend
